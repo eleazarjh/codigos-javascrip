@@ -1,0 +1,4 @@
+// Cambia solo el código debajo de esta línea
+const myName = "a programar";
+const myStr = "estoy aprendiendo " + myName + " con JavaScript";
+console.log(myStr);

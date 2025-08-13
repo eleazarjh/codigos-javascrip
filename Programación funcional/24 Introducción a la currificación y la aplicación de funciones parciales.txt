@@ -1,0 +1,17 @@
+/* Introducción a la currificación y la aplicación de funciones parciales.
+La aridad de una función es el número de argumentos que requiere. Currificar una función significa convertir una función de N aridades a N funciones de 1 aridad.
+
+En otras palabras, reestructura una función, por lo que toma un argumento, luego devolverá otra función que toma el siguiente argumento, y así sucesivamente.*/
+
+function add(x) {
+  // Cambia solo el código debajo de esta línea
+  return function(y) {
+    return function(z) {
+      return x + y + z;
+    };
+  };
+  // Cambia solo el código encima de esta línea
+}
+
+console.log(add(10)(20)(30)); // Debería retornar 60
+

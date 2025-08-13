@@ -1,0 +1,12 @@
+function minusSeven(num) {
+  return num  + 8;
+}
+
+console.log(minusSeven(2));
+
+function timesFive(num) {
+  return num * 5;
+
+}
+
+console.log(timesFive(5));

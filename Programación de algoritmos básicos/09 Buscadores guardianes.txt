@@ -1,0 +1,19 @@
+function findElement(arr, func) {
+  let num = 0;
+  for (let i = 0; i < arr.length; i++) {
+    num = arr[i];
+    if (func(num)) {
+      return num;
+    }
+  }
+
+  return undefined;
+}
+
+console.log(findElement([1, 2, 3, 4], num => num % 2 === 0));
+
+/* Explicación del código
+El desafío nos pide que miremos a través de la matriz. Esto se hace mediante un for bucle.
+La numvariable se pasa a la función, por lo que la establecemos en cada índice de nuestra matriz.
+La función predefinida ya comprueba cada número por nosotros, así que si es “verdadero”, devolvemos ese número.
+Si ninguno de los números de la matriz pasa la prueba de la función, devolvemos indefinido. */

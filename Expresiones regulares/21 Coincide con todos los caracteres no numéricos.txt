@@ -1,0 +1,10 @@
+/* Coincide con todos los caracteres no numéricos
+El último desafío mostró cómo buscar dígitos usando el atajo \dcon una dminúscula. También puedes caracteres que no sean dígitos usando un atajo similar que buscar utilice una Dmayúscula en su lugar.
+
+El atajo para buscar caracteres que no sean dígitos es \D. Esto es igual a la clase de caracteres [^0-9], el cual busca un único carácter que no sea un número entre cero y nueve.
+
+Usa la clase de caracteres abreviada \Dpara contar cuántos caracteres que no sean dígitos hay en los títulos de las películas. */
+
+let movieName = "2001: A Space Odyssey";
+let noNumRegex = /\D/g; // Cambia esta línea
+let result = movieName.match(noNumRegex).length;

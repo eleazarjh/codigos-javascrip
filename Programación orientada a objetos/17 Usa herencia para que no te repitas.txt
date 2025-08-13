@@ -1,0 +1,66 @@
+/* Usa herencia para que no te repitas
+Hay un principio en la programación llamada No te repitas (Don't Repite Yourself "DRY") . La razón por la que el código repetido es un problema es porque cualquier tipo de cambio requiere corregir el código en múltiples lugares. Esto suele significar más trabajo para los programadores y más espacio para errores.
+
+Observe en el siguiente ejemplo cómo el método describees compartido por Birdy Dog:
+
+Bird.prototype = {
+  constructor: Bird,
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+
+Dog.prototype = {
+  constructor: Dog,
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+El método describese repite en dos lugares. El código se puede editar para seguir el principio DRY creando un supertype(o padre) llamado Animal:
+
+function Animal() { };
+
+Animal.prototype = {
+  constructor: Animal, 
+  describe: function() {
+    console.log("My name is " + this.name);
+  }
+};
+Dado que Animalincluye el método describe, puedes eliminarlo de Birdy Dog:
+
+Bird.prototype = {
+  constructor: Bird
+};
+
+Dog.prototype = {
+  constructor: Dog
+};
+El método eatse repite tanto en Catcomo Bear. Edite el código utilizando el principio DRY, moviendo el método eatal supertype Animal. */
+
+function Cat(name) {
+  this.name = name;
+}
+
+Cat.prototype = {
+  constructor: Cat,
+ 
+};
+
+function Bear(name) {
+  this.name = name;
+}
+
+Bear.prototype = {
+  constructor: Bear,
+  
+};
+
+function Animal() { }
+
+Animal.prototype = {
+  constructor: Animal,
+  eat: function() {
+    console.log("nom nom nom");
+  }
+
+};

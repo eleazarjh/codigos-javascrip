@@ -1,0 +1,20 @@
+
+/* Remueva elementos de un arreglo usando rebanada en lugar de empalme
+Un patrón común al trabajar con arreglos es cuando deseas eliminar elementos y conservar el resto del arreglo. JavaScript ofrece el método splicepara esto, que toma argumentos para el índice de dónde comenzar a eliminar elementos, luego la cantidad de elementos para eliminar. Si no se proporciona el segundo argumento, el valor predeterminado es eliminar elementos hasta el final. Sin embargo, el método splicemuta el arreglo original en el que se llama. Por ejemplo:
+
+const cities = ["Chicago", "Delhi", "Islamabad", "London", "Berlin"];
+cities.splice(3, 1);
+Aquí splicedevluelve la "string" Londony la elimina del arreglo cities. citiestendrá el valor de ["Chicago", "Delhi", "Islamabad", "Berlin"].
+
+Como vimos en el último desafío, el método sliceno muta el arreglo original, pero devuelve uno nuevo que puede ser guardado en una variable. Recuerde que el método slicerecibe dos argumentos para indicar el comienzo y el final del segmento (el final es no inclusivo) y retorna estos elementos en un nuevo arreglo. Usar el método sliceen lugar de spliceayuda a prevenir cualquier efecto colateral de mutar un arreglo.
+
+Reescribe la función nonMutatingSpliceusando sliceen lugar de splice. Debe limitar el arreglo proporcionado citiesa una longitud de 3 y devolver un nuevo arreglo con solo los primeros tres elementos.
+
+No modifique el arreglo original proporcionado en la función. */
+function nonMutatingSplice(cities) {
+
+  return cities.slice(0, 3);
+}
+var inputCities = ["Chicago", "Delhi", "Islamabad", "London", "Berlin"];
+console.log(nonMutatingSplice(inputCities));
+

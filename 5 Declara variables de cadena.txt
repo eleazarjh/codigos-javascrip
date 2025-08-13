@@ -1,0 +1,6 @@
+var myFirstName;
+var myLastName; 
+myFirstName = "!eleazar¡";
+myLastName = "!heredia¡"
+console.log(myFirstName);
+console.log(myLastName);

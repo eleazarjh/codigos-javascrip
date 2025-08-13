@@ -1,0 +1,22 @@
+/* Definir una función "Constructor"
+Las funciones Los constructores crean nuevos objetos. Defina propiedades y comportamientos que pertenecerán al nuevo objeto. Piensa que son el modelo para la creación de nuevos objetos.
+
+A continuación se muestra un ejemplo de un constructor:
+
+function Bird() {
+  this.name = "Albert";
+  this.color = "blue";
+  this.numLegs = 2;
+}
+Este constructor define un objeto Birdcon las propiedades name, colory numLegsestablecidas a Albert, blue y 2 respectivamente. Los constructores tienen las siguientes convenciones:
+
+Están definidos con un nombre en mayúscula para distinguirlos de otras funciones que no son constructors.
+Utilizan la palabra clave thispara establecer propiedades del objeto que crearán. Dentro del constructor, thisse refiere al nuevo objeto que creará.
+Los Constructores definen propiedades y comportamientos en vez de devolverlos como un valor como lo harían otras funciones.
+Crea un constructor, Dogcon las propiedades name, colory numLegsque se establece a una cadena, una cadena y un número respectivamente. */
+
+function Dog() {
+  this.name = "mailon";
+  this.color = "black";
+  this.numLegs = 3;
+};

@@ -1,0 +1,30 @@
+/* Cifrado César
+Uno de los cifrados más simples y conocidos es el cifrado César , también conocido como cifrado por desplazamiento . En un cifrado por desplazamiento los significados de las letras se desplazan por una cantidad determinada de letras.
+
+Un uso moderno común es el cifrado ROT13 , donde los valores de las letras son desplazados por 13 lugares. Así A ↔ N, B ↔ Oy así sucesivamente.
+
+Escriba una función que reciba una cadena codificada en ROT13 como entrada y devuelva una cadena decodificada.
+
+Todas las letras estarán en mayúsculas. No transforme ningún carácter no alfabético (espacios, puntuación, por ejemplo), pero si aplíquele el desplazamiento. */
+
+function rot13(str) {
+  return str.replace(/[A-Z]/g, function(char) {
+    return String.fromCharCode((char.charCodeAt(0) - 65 + 13) % 26 + 65);
+  });
+}
+
+// Ejemplo de uso
+console.log(rot13("SERR PBQR PNZC")); // Debería devolver "FREE CODE CAMP"
+console.log(rot13("LBH QVQ VG!")); // Debería devolver "YOU DID IT!"
+console.log(rot13("NOPQRSTUVWXYZABCDEFGHIJKLM")); // Debería devolver "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
+/* Explicación:
+Expresión regular: Utilizamos /[A-Z]/g para buscar todas las letras mayúsculas en la cadena.
+
+Función de reemplazo: Usamos una función dentro de replace que toma cada carácter (char), obtiene su código ASCII con char.charCodeAt(0), y aplica la fórmula de ROT13 para desplazarlo 13 posiciones.
+
+Conversión a carácter: String.fromCharCode convierte el código ASCII resultante de nuevo a un carácter.
+
+Este código decodifica cadenas encriptadas con ROT13, ignorando caracteres no alfabéticos y manteniendo todas las letras en mayúsculas. ¡Pruébalo y dime cómo te va! 🚀
+
+Si necesitas más ayuda con otros ejercicios o cualquier otra cosa, ¡estoy aquí para apoyarte!*/

@@ -1,0 +1,61 @@
+/* Conversor de numeros romanos
+Convierta el número dado en un número romano.
+
+Números romanos	Números arábigos
+METRO	1000
+CENTÍMETRO	900
+D	500
+CD	400
+do	100
+XC	90
+yo	50
+SG	40
+incógnita	10
+IX	9
+V	5
+IV	4
+I	1
+Todas las respuestas de los números romanos deben ser proporcionadas en mayúsculas. */
+
+function convertToRoman(num) {
+  const romanNumerals = [
+    { value: 1000, numeral: 'M' },
+    { value: 900, numeral: 'CM' },
+    { value: 500, numeral: 'D' },
+    { value: 400, numeral: 'CD' },
+    { value: 100, numeral: 'C' },
+    { value: 90, numeral: 'XC' },
+    { value: 50, numeral: 'L' },
+    { value: 40, numeral: 'XL' },
+    { value: 10, numeral: 'X' },
+    { value: 9, numeral: 'IX' },
+    { value: 5, numeral: 'V' },
+    { value: 4, numeral: 'IV' },
+    { value: 1, numeral: 'I' }
+  ];
+
+  let result = '';
+
+  for (let i = 0; i < romanNumerals.length; i++) {
+    while (num >= romanNumerals[i].value) {
+      result += romanNumerals[i].numeral;
+      num -= romanNumerals[i].value;
+    }
+  }
+
+  return result;
+}
+
+// Ejemplo de uso
+console.log(convertToRoman(36)); // Debería devolver "XXXVI"
+console.log(convertToRoman(1987)); // Debería devolver "MCMLXXXVII"
+console.log(convertToRoman(2023)); // Debería devolver "MMXXIII"
+
+/* Explicación:
+Mapa de valores romanos: Creamos un arreglo de objetos que mapean los valores arábigos a sus correspondientes numerales romanos.
+
+Construcción del resultado: Iteramos sobre el arreglo de valores romanos, y mientras el número (num) sea mayor o igual al valor en cuestión, agregamos el numeral romano a la cadena de resultados y restamos el valor de num.
+
+Devolución del resultado: Al finalizar el bucle, la cadena result contendrá el número romano equivalente.
+
+¡Pruébalo y dime cómo te va! Si necesitas más ayuda o quieres resolver otro desafío, estoy aquí para apoyarte. 🚀 */

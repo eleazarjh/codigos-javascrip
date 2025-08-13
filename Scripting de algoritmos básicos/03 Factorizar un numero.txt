@@ -1,0 +1,92 @@
+/* Factorizar un numero
+Devuelve el factorial del entero proporcionado.
+
+Si el número entero está representado con la letra n, un factorial es el producto de todos los enteros positivos menores o iguales a n.
+
+Los factoriales suelen representarse con la abreviatura.n!
+
+Por ejemplo:5! = 1 * 2 * 3 * 4 * 5 = 120
+
+Sólo se proporcionarán a la función los enteros mayores o iguales a cero. */
+
+function factorialize(num) {
+   if (num <= 0) {
+    return 1;
+  }
+  return num * factorialize(num - 1);
+}
+
+factorialize(5);
+console.log(factorialize(5));
+
+/* Explicación del código
+Observe que en la primera línea tenemos la condición terminal, es decir, una condición para verificar el final de la recursión. Si num == 0, entonces devolvemos 1, es decir, finalizando efectivamente la recursión e informando a la pila que propague este valor a los niveles superiores. Si no tenemos esta condición, la recursión continuaría hasta que se consuma el espacio de la pila, lo que daría como resultado un desbordamiento de pila . 1.9k.
+
+Enlaces relevantes
+Recursión 2.4k
+Factorización 1.3k
+Operadores aritméticos 476 */
+
+/* Soluciones
+ Solución 1 (Haga clic para mostrar/ocultar)
+Solución de bucle
+
+function factorialize(num) {
+  let product = 1;
+  for (let i = 2; i <= num; i++) {
+    product *= i;
+  }
+  return product;
+}
+
+factorialize(5);
+
+Explicación del código
+Dado que los valores de retorno de la función siempre serán mayores o iguales a 1, productse inicializa en uno. En el caso en que el número sea 0, la condición del bucle for será falsa, pero dado que productse inicializa como 1, tendrá el valor correcto cuando returnse ejecute la instrucción.
+
+Para todos los números pasados ​​a la función que sean mayores que uno, el forbucle simple se incrementará ien uno en cada iteración y recalculará producthasta el valor num.
+
+ Solución 2 (Haga clic para mostrar/ocultar)
+Solución recursiva
+
+function factorialize(num) {
+  if (num <= 0) {
+    return 1;
+  }
+  return num * factorialize(num - 1);
+}
+
+factorialize(5);
+
+Explicación del código
+Observe que en la primera línea tenemos la condición terminal, es decir, una condición para verificar el final de la recursión. Si num == 0, entonces devolvemos 1, es decir, finalizando efectivamente la recursión e informando a la pila que propague este valor a los niveles superiores. Si no tenemos esta condición, la recursión continuaría hasta que se consuma el espacio de la pila, lo que daría como resultado un desbordamiento de pila . 1.9k.
+
+Enlaces relevantes
+Recursión 2.4k
+Factorización 1.3k
+Operadores aritméticos 476
+
+Solución 3 (Haga clic para mostrar/ocultar)
+
+function factorialize(num, factorial = 1) {
+  if (num <= 0) {
+    return factorial;
+  } else {
+    return factorialize(num - 1, factorial * num);
+  }
+}
+
+factorialize(5);
+
+Explicación del código
+En esta solución, utilizamos recursión de cola. 1.1kpara optimizar el uso de la memoria.
+
+En la recursión de cabeza tradicional, el modelo típico es que primero se realizan las llamadas recursivas y luego se toma el valor de retorno de la llamada recursiva y se calcula el resultado. De esta manera, no se obtiene el resultado del cálculo hasta que se ha obtenido el resultado de cada llamada recursiva.
+
+En la recursión de cola, primero se realizan los cálculos y luego se ejecuta la llamada recursiva, pasando los resultados del paso actual al siguiente paso recursivo. Esto da como resultado que la última instrucción tenga el formato (return (recursive-function params)).
+
+En esta solución, con cada evaluación de la llamada recursiva, se actualiza el factorial. Esto es diferente de la solución recursiva principal, donde todos los cálculos de evaluación se almacenan en la pila hasta que se alcanza el caso base.
+
+Enlaces relevantes
+Recursión de cola 1.8k */
+

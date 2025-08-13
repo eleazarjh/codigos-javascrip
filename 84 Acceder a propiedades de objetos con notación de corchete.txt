@@ -1,0 +1,16 @@
+//La segunda manera de acceder a las propiedades de un objeto es con la notación de corchetes ( []). Si la propiedad del objeto al que intentas acceder tiene un espacio en el nombre, necesitarás usar notación de corchetes.
+//Sin embargo, también puedes utilizar la notación de corchetes en las propiedades de objeto sin espacios.
+
+//Aquí hay un ejemplo de cómo usar la notación de corchetes para leer la propiedad de un objeto:
+
+
+// Configuración
+var testObj = {
+  "an entree": "hamburger",
+  "my side": "veggies",
+  "the drink": "water"
+};
+
+// Cambia solo el código debajo de esta línea
+var entreeValue = testObj["an entree"];   // Cambia esta línea
+var drinkValue = testObj['the drink']; // Cambia esta línea

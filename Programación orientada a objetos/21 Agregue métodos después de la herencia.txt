@@ -1,0 +1,45 @@
+/* Agregue métodos después de la herencia
+Una función constructora que hereda su objeto prototypede una función constructora "supertype" puede seguir teniendo sus propios métodos además de los heredados.
+
+Por ejemplo, Birdes un constructor que hereda su prototypede Animal:
+
+function Animal() { }
+Animal.prototype.eat = function() {
+  console.log("nom nom nom");
+};
+function Bird() { }
+Bird.prototype = Object.create(Animal.prototype);
+Bird.prototype.constructor = Bird;
+Además de lo que se hereda de Animal, se quiere añadir un comportamiento que sea exclusivo de los objetos Bird. Aquí, Birdobtendrás una función fly(). Las funciones se añaden al prototypedel Bird'smismo modo que cualquier función constructora:
+
+Bird.prototype.fly = function() {
+  console.log("I'm flying!");
+};
+Ahora las instancias de Birdtendrán métodos tanto eat()como fly():
+
+let duck = new Bird();
+duck.eat();
+duck.fly();
+duck.eat()mostrará la cadena nom nom nomen consola, y duck.fly()mostrará la cadena I'm flying!.
+
+Agregue el código necesario para que el objeto Dogherede de Animaly el constructor prototypede Dogsea establecido en Dog. A continuación agregue el método bark()al objeto Dog, para que beaglepueda "comer" eat()y "ladrar" bark(). El método bark()debe imprimirse Woof!por consola. */
+
+function Animal() { }
+Animal.prototype.eat = function() { console.log("nom nom nom"); };
+
+function Dog() { }
+
+// Cambia solo el código debajo de esta línea
+Dog.prototype = Object.create(Animal.prototype);
+Dog.prototype.constructor = Dog;
+
+Dog.prototype.bark = function() {
+  console.log("Woof!");
+};
+
+// Cambia solo el código encima de esta línea
+
+let beagle = new Dog();
+
+beagle.eat(); 
+beagle.bark();

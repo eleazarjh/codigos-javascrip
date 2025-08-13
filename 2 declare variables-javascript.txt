@@ -1,0 +1,3 @@
+var myName = "Eleazar";
+console.log(myName);
+// con var declaro una variable

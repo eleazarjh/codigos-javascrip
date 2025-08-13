@@ -1,0 +1,15 @@
+ //Comparaciones con el operador lógico "or" y se expresa asi (||)
+function testLogicalOr(val) {
+  // Cambia solo el código debajo de esta línea
+
+ if (val < 10 || val > 20 ) {
+    return "Outside";
+  }
+  (val > 9 < 20);
+
+
+  // Cambia solo el código encima de esta línea
+  return "Inside";
+}
+console.log(testLogicalOr(15));
+console.log(testLogicalOr(15));

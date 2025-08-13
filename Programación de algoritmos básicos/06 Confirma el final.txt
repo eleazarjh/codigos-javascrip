@@ -1,0 +1,19 @@
+/* Confirma el final
+Evalúa si una cadena (primer argumento, str) termina con la cadena de destino dada (segundo argumento, target).
+
+Este desafío puede resolverse con el método .endsWith()que fue introducido en ES2015. Pero para el propósito de este desafío, nos gustaría que usaras uno de los métodos de subcadena de JavaScript en su lugar. */
+
+function confirmEnding(str, target) {
+  return str.slice(str.length - target.length) === target;
+}
+
+confirmEnding("He has to give me a new name", "name");
+
+/* Explicación del código
+Primero usamos el slice método copiar la cadena.
+Para obtener los últimos caracteres str equivalentes a la target longitud de utilizamos el slice método.
+El primer parámetro dentro del slice método es el índice inicial y el segundo parámetro sería el índice final.
+Por ejemplo str.slice(10, 17)devolvería give me.
+En este caso solo incluimos un parámetro que copiará todo del índice inicial.
+Restamos la longitud de str y la longitud de target, de esta manera obtendremos los últimos caracteres restantes equivalentes a la target longitud de .
+Finalmente comparamos el resultado de retorno de slice target y verificamos si tienen los mismos caracteres. */

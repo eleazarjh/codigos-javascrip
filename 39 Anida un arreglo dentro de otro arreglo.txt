@@ -1,0 +1,3 @@
+// Cambia solo el código debajo de esta línea
+const myArray = [["Estudio", 3], ["JavaScript", 4]];
+console.log(myArray);

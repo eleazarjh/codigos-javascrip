@@ -1,0 +1,26 @@
+/* Devolver parte de un arreglo mediante el método slice
+El método slicedevuelve una copia de ciertos elementos de un arreglo. Puede tomar dos argumentos, el primero da el índice de dónde comenzar el corte, el segundo es el índice de dónde terminar el corte (y no es inclusivo). Si no se proporcionan los argumentos, el valor predeterminado es comenzar desde el principio del arreglo hasta el final, la cual es una manera fácil de hacer una copia de todo el arreglo. El método sliceno muta el arreglo original, pero devuelve uno nuevo.
+
+Por ejemplo:
+
+const arr = ["Cat", "Dog", "Tiger", "Zebra"];
+const newArray = arr.slice(1, 3);
+newArrayTendría el valor de ["Dog", "Tiger"].
+
+Utiliza el método sliceen la función sliceArraypara retornar parte del arreglo animdados los índices beginSlicey endSlice. La función debe devolver un arreglo. */
+
+function sliceArray(anim, beginSlice, endSlice) {
+  // Cambia solo el código debajo de esta línea
+return anim.slice(beginSlice, endSlice);
+
+  // Cambia solo el código encima de esta línea
+}
+
+const inputAnim = ["Cat", "Dog", "Tiger", "Zebra", "Ant"];
+console.log(sliceArray(inputAnim, 1, 3));
+
+/* Explicación del código
+La función se puede escribir simplemente escribiendo una línea de código: una declaración de retorno. Tal como en el ejemplo dado, corte la matriz que la función toma como parámetro utilizando los parámetros beginSlice y endSlice como parámetros para el slice()método.
+Recuerde la estructura del slice()método:
+
+Enlaces relevantes */

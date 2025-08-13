@@ -1,0 +1,19 @@
+/* Especifica el menor y mayor número de coincidencias
+Recuerde que se utiliza el signo más +para buscar uno o más caracteres y el asterisco *para buscar cero o más caracteres. Esto es conveniente, pero a veces quieres coincidir con cierta gama de patrones.
+
+Puedes especificar el número inferior y superior de patrones utilizando especificadores de cantidad . Para los especificadores de cantidad de llaves utilizamos ( {y }). Pon dos números entre las llaves - para el número inferior y superior de patrones.
+
+Por ejemplo, para que coincida con la letra asi aparece entre 3y 5veces en la cadena ah, la expresión regular debe ser /a{3,5}h/.
+
+let A4 = "aaaah";
+let A2 = "aah";
+let multipleA = /a{3,5}h/;
+multipleA.test(A4);
+multipleA.test(A2);
+La primera llamada a testdevuelve true, mientras que la segunda devuelve false.
+
+Modifica la expresión regular ohRegexpara que coincida con toda la frase Oh nosolo cuando tengas de 3a 6letras h. */
+
+let ohStr = "Ohhh no";
+let ohRegex = /Oh{3,6}\sno/; // Cambia esta línea
+let result = ohRegex.test(ohStr);

@@ -1,0 +1,7 @@
+var saludo = "Hola Mundo";
+
+console.log(saludo);
+
+// es el que ejecuta el comando la linea de codigo que escribe 
+
+/*console.log es el que ejecuta el comando de la linea de codigo que escribes*/

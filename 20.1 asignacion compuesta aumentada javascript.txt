@@ -1,0 +1,9 @@
+let a = 3;
+let b = 17;
+let c = 12;
+
+// Cambia solo el código debajo de esta línea
+a += a + 9;
+b += b - 8;
+c += c - 5;
+console.log(a,b,c);

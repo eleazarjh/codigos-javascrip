@@ -1,0 +1,18 @@
+/* Combina dos arreglos utilizando el método "concat"
+Concatenación significa unir elementos de extremo a extremo. JavaScript ofrece el método concatpara cadenas y arreglos, que funciona de la misma manera. Para arreglos, el método es llamado desde un arreglo, un segundo arrelgo se proporciona como argumento de concat, este se agregará al final del primer arreglo. Devuelve un nuevo arreglo, sin mutar ninguno de los arreglos originales. Aquí hay un ejemplo:
+
+[1, 2, 3].concat([4, 5, 6]);
+El arreglo devuelto sería [1, 2, 3, 4, 5, 6].
+
+Usa el método concaten la función nonMutatingConcatpara concatenar attachal final de original. La función debe devolver el arreglo concatenado. */
+
+function nonMutatingConcat(original, attach) {
+  // Cambia solo el código debajo de esta línea
+
+return original.concat(attach);
+  // Cambia solo el código encima de esta línea
+}
+
+const first = [1, 2, 3];
+const second = [4, 5];
+console.log(nonMutatingConcat(first, second));

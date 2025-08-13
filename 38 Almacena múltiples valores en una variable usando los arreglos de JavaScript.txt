@@ -1,0 +1,3 @@
+// Cambia solo el código debajo de esta línea
+const myArray = ["Eleazar", 50, "Jose", 40, "Brando", 20,];
+console.log(myArray);

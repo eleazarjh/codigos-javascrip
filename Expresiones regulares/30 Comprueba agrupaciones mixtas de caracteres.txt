@@ -1,0 +1,20 @@
+/* Comprueba agrupaciones mixtas de caracteres
+A veces queremos comprobar grupos de caracteres utilizando una expresión regular y para conseguirlo usamos paréntesis ().
+
+Si deseas encontrar Penguino Pumpkinen una cadena, puedes usar la siguiente expresión regular:/P(engu|umpk)in/g
+
+Luego, comprueba si los grupos de cadena deseados están en la cadena de prueba usando el método test().
+
+let testStr = "Pumpkin";
+let testRegex = /P(engu|umpk)in/;
+testRegex.test(testStr);
+El método testaquí devolverá true.
+
+Corrige la expresión regular para que compruebe los nombres de Franklin Roosevelto Eleanor Rooseveltde una manera sensata a mayúsculas y minúsculas y haciendo concesiones para los segundos nombres.
+
+Luego, corrija el código para que la expresión regular que ha creado se compruebe con myStringy devuelva trueo falsedependiendo de si la expresión regular coincide. */
+
+let myString = "Eleanor Roosevelt";
+let myRegex = /(Franklin|Eleanor) (([A-Z]\.?|[A-Z][a-z]+) )?Roosevelt/; // Cambia esta línea
+let result = myRegex.test(myString); // Cambia esta línea
+// Después de pasar el desafío experimenta con myString y observa cómo funciona la agrupación

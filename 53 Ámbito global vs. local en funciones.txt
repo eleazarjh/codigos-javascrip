@@ -1,0 +1,13 @@
+// Configuración
+const outerWear = "T-Shirt";
+
+function myOutfit() {
+  // Cambia solo el código debajo de esta línea
+ var outerWear = "sweater";
+
+console.log(myOutfit);
+  // Cambia solo el código encima de esta línea
+  return outerWear;
+}
+console.log(myOutfit());
+console.log(outerWear);

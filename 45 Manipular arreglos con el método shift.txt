@@ -1,0 +1,11 @@
+// Configuración
+const myArray = [["John", 23], ["dog", 3]];
+
+// Cambia solo el código debajo de esta línea
+const removedFromMyArray = myArray.shift();
+
+console.log(myArray);
+// myArray es igual [[ "dog", 3]]
+
+console.log(removedFromMyArray);
+// removedFromMyArray es igual a ["john", 23]

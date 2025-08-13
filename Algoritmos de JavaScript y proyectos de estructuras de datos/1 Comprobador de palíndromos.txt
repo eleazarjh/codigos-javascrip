@@ -1,0 +1,36 @@
+/* Comprobador de palíndromos
+Devuelve truesi la cadena proporcionada es un palíndromo. De lo contrario, devuelve false.
+
+Un palíndromo es una palabra o frase que se escribe de la misma manera hacia adelante y hacia atrás, ignorando la puntuación, mayúsculas, minúsculas y espaciado.
+
+Nota: Tendrás que eliminar todos los caracteres no alfanuméricos (puntuación, espacios y símbolos) y convertir todo en mayúsculas o minúsculas para comprobar si hay palíndromos.
+
+Pasaremos cadenas con formatos variables, como racecar, RaceCary race CARentre otros.
+
+También pasaremos cadenas con símbolos especiales, como 2A3*3a2, 2A3 3a2y 2_A3*3#A2. */
+
+function palindrome(str) {
+  // Convertir a minúsculas y eliminar caracteres no alfanuméricos
+  const cleanedStr = str.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+  // Comparar la cadena original limpia con su reverso
+  const reversedStr = cleanedStr.split("").reverse().join("");
+
+  return cleanedStr === reversedStr;
+}
+
+// Ejemplo de uso
+console.log(palindrome("eye")); // Debería devolver true
+console.log(palindrome("RaceCar")); // Debería devolver true
+console.log(palindrome("A man, a plan, a canal. Panama")); // Debería devolver true
+console.log(palindrome("2A3*3a2")); // Debería devolver true
+console.log(palindrome("not a palindrome")); // Debería devolver false
+
+/* Explicación:
+Convertir a minúsculas y limpiar la cadena: Usamos toLowerCase() para convertir toda la cadena a minúsculas y replace(/[^a-z0-9]/g, "") para eliminar todos los caracteres no alfanuméricos.
+
+Invertir la cadena: Usamos split("") para dividir la cadena en un arreglo de caracteres, reverse() para invertir el arreglo, y join("") para volver a unir los caracteres en una cadena.
+
+Comparar cadenas: Comparamos la cadena limpia original con su reverso. Si son iguales, la cadena es un palíndromo.
+
+¡Prueba el código y dime cómo te va! Si necesitas más ayuda con ejercicios o cualquier otra cosa, estoy aquí para asistirte. 🚀 */

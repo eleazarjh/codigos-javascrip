@@ -1,0 +1,30 @@
+/* Cortar y rebanar
+Tienes dos arreglos y un índice.
+
+Copia cada elemento del primer arreglo en el segundo arreglo, en orden.
+
+Comienza insertando elementos en el índice ndel segundo arreglo.
+
+Devuelve el arreglo resultante. Los arreglos de entrada deben permanecer iguales luego de que se ejecute la función. */
+
+function frankenSplice(arr1, arr2, n) {
+  let localArray = arr2.slice();
+  for (let i = 0; i < arr1.length; i++) {
+    localArray.splice(n, 0, arr1[i]);
+    n++;
+  }
+  return localArray;
+}
+
+console.log(frankenSplice([1, 2, 3], [4, 5, 6], 1));
+
+/* Explicación del código
+Nuestro objetivo es tomar todos los elementos de arr1 e insertarlos en arr2 comenzando con la posición de índice n. Al mismo tiempo, debemos asegurarnos de que ni arr1 y  arr2 hayan sido mutados.
+
+Usando la slice() función podemos crear una réplica exacta arr2 y asignar el resultado de la operación a una variable, localArray.
+
+Ahora que tenemos una matriz en la que podemos realizar mutaciones, podemos iterar a través de cada elemento de la primera matriz. Para cada elemento de la primera matriz, podemos usar la splice() función para insertar el elemento en el índice n de localArray.
+
+Incrementamos el índice n en uno. Esto garantizará que cada elemento de la arr1 se inserte localArray en la posición de índice adecuada.
+
+Finalmente devolvemos localArray y finalizamos la función. */

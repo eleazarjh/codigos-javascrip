@@ -1,0 +1,33 @@
+/* Usa recursión para crear un rango de números
+Continuando con el desafío anterior, te ofrecemos otra oportunidad de crear una función recursiva para resolver un problema.
+
+Hemos definido una función llamada rangeOfNumberscon dos parámetros. La función debe devolver un arreglo de enteros que comienza con el número representado por el parámetro startNumy termina con el número representado por el parámetro endNum. El número inicial será siempre menor o igual que el número final. Tu función debe utilizar recursión, llamándose a sí misma, y ​​no utilizar bucles de ningún tipo. También debe funcionar en el caso que startNumy endNumsean iguales. */
+
+/* hay tres forma de resolver este problema o de declarar esta funcion*/
+// esta es una.
+function rangeOfNumbers(startNum, endNum) {
+  if (endNum < startNum) {
+    return [];
+  } else {
+    const numbers = rangeOfNumbers(startNum, endNum - 1);
+    numbers.push(endNum);
+    return numbers;
+  }
+}  
+//esta es la dos
+/* function rangeOfNumbers(startNum, endNum) {
+  return endNum < startNum
+    ? []
+    : rangeOfNumbers(startNum, endNum - 1).concat(endNum);
+} */
+
+// esta es la 3 opcion
+/*function rangeOfNumbers(startNum, endNum) {
+  return endNum < startNum
+    ? []
+    : [...rangeOfNumbers(startNum, endNum - 1), endNum];
+} */
+
+console.log(rangeOfNumbers(1, 5));
+console.log(rangeOfNumbers(6, 9));
+console.log(rangeOfNumbers(4, 4));

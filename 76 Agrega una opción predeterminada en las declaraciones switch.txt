@@ -1,0 +1,30 @@
+function switchOfStuff(val) {
+  let answer = "";
+  // Cambia solo el código debajo de esta línea
+switch (val) {
+  case "a":
+  answer = "apple";
+  break;
+  case "b":
+  answer = "bird";
+  break;
+  case "c":
+  answer = "cat";
+  break
+  case "d":
+  answer = "stuff";
+  break
+  case 4:
+  answer = "stuff";
+  break
+default:
+      answer = "stuff";
+      break;
+}
+
+
+  // Cambia solo el código encima de esta línea
+  return answer;
+}
+
+console.log(switchOfStuff(4));

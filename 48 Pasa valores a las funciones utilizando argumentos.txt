@@ -1,0 +1,8 @@
+function functionWithArgs(a, b) {
+  var suma = a + b;
+  console.log(suma);
+
+}
+
+functionWithArgs(1, 2);
+functionWithArgs(7, 9);

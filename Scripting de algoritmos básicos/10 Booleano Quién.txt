@@ -1,0 +1,13 @@
+/* Booleano Quién
+Comprueba si el valor está clasificado como booleano primitivo. Devuelve trueo false.
+
+Los booleanos primitivos son truey false. */
+
+function booWho(bool) {
+ return typeof bool === "boolean";
+}
+
+console.log(booWho(null));
+
+/* Explicación del código
+Utiliza el operador typeof para comprobar si la variable es booleana. Si lo es, devolverá true. De lo contrario, si es de cualquier otro tipo, devolverá false. */

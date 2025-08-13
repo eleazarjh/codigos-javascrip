@@ -1,0 +1,14 @@
+/* Genera números enteros aleatorios dentro de un rango
+Puedes generar un número entero aleatorio en el rango de cero a un número determinado. También puedes elegir un número inferior diferente para este rango.
+
+Llamarás a tu número mínimo minya tu número máximo max.
+
+Esta fórmula da un número entero aleatorio en el rango desde minhasta max. Tómate un momento para leerla e intenta entender lo que este código está haciendo:
+
+Math.floor(Math.random() * (max - min + 1)) + min
+Crea una función llamada randomRangeque tenga un rango myMiny myMaxy devuelva un número entero aleatorio mayor o igual a myMin, y es menor o igual a myMax. */
+
+function randomRange(myMin, myMax) {
+
+   return Math.floor(Math.random() * (myMax - myMin + 1) + myMin);
+}

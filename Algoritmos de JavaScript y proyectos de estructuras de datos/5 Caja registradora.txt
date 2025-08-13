@@ -1,0 +1,116 @@
+/* Caja registradora
+Diseña una función checkCashRegister()que acepta el precio de compra como primer argumento ( price), la cantidad pagada como segundo argumento ( cash), y el dinero en efectivo que tiene la caja ( cid) como tercer argumento.
+
+cides un arreglo 2D que enumera las monedas disponibles.
+
+La función checkCashRegister()siempre debe devolver un objeto con una clave statusy una clave change.
+
+Devuelve {status: "INSUFFICIENT_FUNDS", change: []}si el efectivo en caja es menor que el cambio necesario, o si no puedes devolver el cambio exacto.
+
+Devuelve {status: "CLOSED", change: [...]}si el efectivo en caja como valor de la clave changees igual al cambio que se debe entregar.
+
+En cualquier otro caso, devuelve {status: "OPEN", change: [...]}, con el cambio a entrega en monedas y billetes, ordenados de mayor a menor, como valor de la clave change.
+
+Unidad Monetaria	Importar
+Centavo	$0,01 (Centavos)
+Níquel	$0.05 (NÍQUEL)
+Décimo	$0.1 (DIEZ CENTAVOS)
+Cuarto	$0,25 (CUARTO)
+Dólar	$1 (UNO)
+Cinco dólares	$5 (CINCO)
+Diez dólares	$10 (DIEZ)
+Veinte dólares	$20 (VIEJO)
+Cien dólares	$100 (CIEN)
+Vea a continuación un ejemplo de un arreglo de efectivo en caja:
+
+[
+  ["PENNY", 1.01],
+  ["NICKEL", 2.05],
+  ["DIME", 3.1],
+  ["QUARTER", 4.25],
+  ["ONE", 90],
+  ["FIVE", 55],
+  ["TEN", 20],
+  ["TWENTY", 60],
+  ["ONE HUNDRED", 100]
+]
+ */
+
+function checkCashRegister(price, cash, cid) {
+  const currencyUnits = [
+    ["PENNY", 0.01],
+    ["NICKEL", 0.05],
+    ["DIME", 0.1],
+    ["QUARTER", 0.25],
+    ["ONE", 1],
+    ["FIVE", 5],
+    ["TEN", 10],
+    ["TWENTY", 20],
+    ["ONE HUNDRED", 100]
+  ];
+  
+  let changeDue = cash - price;
+  const totalCid = cid.reduce((sum, [unit, amount]) => sum + amount, 0).toFixed(2);
+
+  if (changeDue > totalCid) {
+    return { status: "INSUFFICIENT_FUNDS", change: [] };
+  }
+
+  if (changeDue.toFixed(2) === totalCid) {
+    return { status: "CLOSED", change: cid };
+  }
+
+  let changeArray = [];
+
+  for (let i = currencyUnits.length - 1; i >= 0; i--) {
+    const [unit, value] = currencyUnits[i];
+    let amountInDrawer = cid[i][1];
+    let amountToReturn = 0;
+
+    while (changeDue >= value && amountInDrawer > 0) {
+      amountToReturn += value;
+      changeDue -= value;
+      amountInDrawer -= value;
+      changeDue = changeDue.toFixed(2);
+    }
+
+    if (amountToReturn > 0) {
+      changeArray.push([unit, amountToReturn]);
+    }
+  }
+
+  if (changeDue > 0) {
+    return { status: "INSUFFICIENT_FUNDS", change: [] };
+  }
+
+  return { status: "OPEN", change: changeArray };
+}
+
+// Ejemplo de uso
+console.log(checkCashRegister(19.5, 20, [
+  ["PENNY", 1.01], 
+  ["NICKEL", 2.05], 
+  ["DIME", 3.1], 
+  ["QUARTER", 4.25], 
+  ["ONE", 90], 
+  ["FIVE", 55], 
+  ["TEN", 20], 
+  ["TWENTY", 60], 
+  ["ONE HUNDRED", 100]
+])); 
+// Debería devolver { status: "OPEN", change: [["QUARTER", 0.5]] }
+
+/* Explicación:
+Unidades de moneda: Definimos un arreglo con las unidades de moneda y sus valores.
+
+Cambio total: Calculamos el cambio total usando el precio y el efectivo entregado.
+
+Total en caja: Calculamos el total de dinero disponible en la caja.
+
+Verificación de fondos insuficientes o caja cerrada: Comparamos el cambio debido con el total en caja para determinar si hay fondos insuficientes o si la caja se cierra.
+
+Calcular el cambio: Iteramos a través de las unidades de moneda de mayor a menor, restando del cambio debido y del efectivo en caja hasta que no se pueda devolver más cambio.
+
+Verificación de cambio exacto: Si el cambio debido no se puede devolver exactamente, devolvemos INSUFFICIENT_FUNDS.
+
+¡Pruébalo y dime cómo te va! Si tienes más desafíos o necesitas más ayuda, estoy aquí para ayudarte. 🚀 */

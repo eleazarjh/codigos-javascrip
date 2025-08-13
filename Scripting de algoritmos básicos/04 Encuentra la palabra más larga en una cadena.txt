@@ -1,0 +1,27 @@
+/* Encuentra la palabra más larga en una cadena
+Devuelve la longitud de la palabra más larga en la oración proporcionada.
+
+Tu respuesta debe ser un número. */
+
+function findLongestWordLength(str) {
+  // split the string into individual words
+  const words = str.split(" ");
+
+  // words only has 1 element left that is the longest element
+  if (words.length == 1) {
+    return words[0].length;
+  }
+
+  // if words has multiple elements, remove the first element
+  // and recursively call the function
+  return Math.max(
+    words[0].length,
+    findLongestWordLength(words.slice(1).join(" "))
+  );
+}
+
+findLongestWordLength("The quick brown fox jumped over the lazy dog");
+
+
+/* Explicación del código
+La primera línea divide la cadena en palabras individuales. Luego, verificamos si wordssolo queda 1 elemento. Si es así, ese es el elemento más largo y lo devolvemos. De lo contrario, eliminamos el primer elemento y llamamos recursivamente a la función findLongestWord, que devuelve el máximo entre la longitud del primer resultado y la llamada recursiva .*/

@@ -1,0 +1,56 @@
+/* Itera a través de las claves de un objeto con una sentencia "for...in"
+En ocasiones, necesitas iterar todas las claves de un objeto. Puedes usar un bucle para...in para hacerlo. Un bucle para...in se ve así:
+
+const refrigerator = {
+  'milk': 1,
+  'eggs': 12,
+};
+
+for (const food in refrigerator) {
+  console.log(food, refrigerator[food]);
+}
+Este código saca por consola milk 1y eggs 12, cada par clave-valor en su propia línea.
+
+Definimos una variable fooden la declaración del bucle, en cada iteración el valor de esta variable toma el valor una de las claves del objeto. De esta manera cada nombre de comida se escribe en la consola.
+
+NOTA: Los objetos no mantienen un orden para las claves almacenadas como lo hacen los arreglos; por lo tanto, la posición de una clave en un objeto, o el orden relativo en el que aparece, es irrelevante cuando se hace referencia o se accede a esa clave.
+
+Hemos definido una función countOnlineque acepta un argumento allUsers. Usa una sentencia for...in dentro de esta función para recorrer el objeto allUsersy devolver el número de usuarios que tienen la propiedad onlineigual a true. Un ejemplo del tipo de objeto que podría ser pasado a countOnlinese muestra a continuación. Cada usuario tendrá una propiedad onlinecon su valor igual a trueo false.
+
+{
+  Alan: {
+    online: false
+  },
+  Jeff: {
+    online: true
+  },
+  Sarah: {
+    online: false
+  }
+} */
+
+const users = {
+  Alan: {
+    online: false
+  },
+  Jeff: {
+    online: true
+  },
+  Sarah: {
+    online: false
+  }
+}
+
+function countOnline(allUsers) {
+  // Cambia solo el código debajo de esta línea
+  let result = 0;
+  for (let users in allUsers) {
+    if (allUsers[users].online === true) {
+      result++;
+    }
+  }
+  return result;
+  // Cambia solo el código encima de esta línea
+}
+
+console.log(countOnline(users));

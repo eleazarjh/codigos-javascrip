@@ -1,0 +1,28 @@
+/* Invierte una cadena
+Invertir la cadena proporcionada y devolver la cadena invertida.
+
+Por ejemplo, "hello"debe convertirse en "olleh". */
+
+function reverseString(str) {
+  return str
+    .split("") 
+    .reverse()
+    .join("");
+}
+
+reverseString("hello");
+console.log(reverseString("hello"));
+
+/* Explicación del código
+Nuestro objetivo es tomar la entrada, str, y devolverla en sentido inverso. Nuestro primer paso es dividir la cadena por caracteres usando split(''). Observe que no dejamos nada entre las comillas simples, esto le indica a la función que divida la cadena por cada carácter.
+
+El uso de la split()función convertirá nuestra cadena en una matriz de caracteres; tenlo en cuenta a medida que avanzamos.
+
+A continuación, encadenamos la reverse()función, que toma nuestra matriz de caracteres y los invierte.
+
+Por último, encadenamos join('') para volver a juntar nuestros caracteres en una cadena. Observe una vez más que no dejamos espacios en el argumento de unión, esto garantiza que la matriz de caracteres se vuelva a unir con cada carácter.
+
+Enlaces relevantes
+str.split() 3.8k
+arr.reverse() 2.1k
+arr.unirse() 1.4k */

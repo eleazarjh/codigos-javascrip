@@ -1,0 +1,15 @@
+//Crea un objeto que representa a un perro llamado myDogque contiene las propiedades name(una cadena), legs, tailsy friends.
+
+Puedes establecer estas propiedades del objeto a los valores que quieras, siempre y cuando name sea una cadena, legsy tails sean números, y friends sea un arreglo.//
+
+const myDog = {
+  // Cambia solo el código debajo de esta línea
+  "name": "Camper",
+  "legs": 4,
+  "tails": 1,
+  "friends": ["everything!"]
+
+
+  // Cambia solo el código encima de esta línea
+};
+console.log(myDog);

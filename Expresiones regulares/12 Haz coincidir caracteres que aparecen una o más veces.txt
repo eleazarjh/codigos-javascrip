@@ -1,0 +1,14 @@
+ /* Haz coincidir caracteres que aparecen una o más veces
+A veces, es necesario coincidir con un carácter (o grupo de caracteres) que aparezca una o más veces seguidas. Esto significa que aparece al menos una vez, y puede repetirse.
+
+Puedes usar el carácter +para comprobar si es así. Recuerde, el carácter o patrón debe estar presente consecutivamente. Es decir, el carácter tiene que repetirse uno tras otro.
+
+Por ejemplo, /a+/gencontraría una coincidencia en abcy regresaría ["a"]. Debido al +, también encontraría una sola coincidencia en aabcy regresaría ["aa"].
+
+Si en su lugar estuvieras comprobando la cadena abab, se encontrarían dos coincidencias y regresaría ["a", "a"]porque los caracteres ano están en fila; hay una bentre ellos. Finalmente, dado que no hay una aen la cadena bcd, no se encontraría una coincidencia.
+
+Quieres encontrar coincidencias cuando la letra socurre una o más veces en Mississippi. Escribe una expresión regular que utilice el signo +. */
+ 
+ let difficultSpelling = "Mississippi";
+let myRegex = /s+/g; // Cambia esta línea
+let result = difficultSpelling.match(myRegex);

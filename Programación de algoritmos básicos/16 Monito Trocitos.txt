@@ -1,0 +1,34 @@
+/* Monito Trocitos
+Escribe una función que divide un arreglo (primer argumento) en grupos de la longitud size(segundo argumento) y los devuelva como un arreglo bidimensional. */
+
+function chunkArrayInGroups(arr, size) {
+  let temp = [];
+  const result = [];
+
+  for (let a = 0; a < arr.length; a++) {
+    if (a % size !== size - 1) temp.push(arr[a]);
+    else {
+      temp.push(arr[a]);
+      result.push(temp);
+      temp = [];
+    }
+  }
+
+  if (temp.length !== 0) result.push(temp);
+  return result;
+}
+
+console.log(chunkArrayInGroups(["a", "b", "c", "d"], 2));
+
+/* Explicación del código
+En primer lugar, creamos dos matrices vacías llamadas temp y result, que eventualmente devolveremos.
+
+Nuestro bucle for se repite hasta que a sea igual o mayor que la longitud de la matriz en nuestra prueba.
+
+Dentro de nuestro bucle, empujamos a temp usar temp.push(arr[a]); si el resto de a / size no es igual a size - 1.
+
+De lo contrario, empujamos a temp, empujamos temp a la result variable y reiniciamos temp a una matriz vacía.
+
+A continuación, si tempno es una matriz vacía, la enviamos a result.
+
+Finalmente, devolvemos el valor de result. */

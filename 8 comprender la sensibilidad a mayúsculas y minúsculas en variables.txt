@@ -1,0 +1,9 @@
+// Declaración de variables
+var studlyCapVar = 10;
+var properCamelCase = "A String";
+var titleCaseOver = 9000;
+
+// Asignación de variables
+studlyCapVar = 10;
+properCamelCase = "A String";
+titleCaseOver = 9000;

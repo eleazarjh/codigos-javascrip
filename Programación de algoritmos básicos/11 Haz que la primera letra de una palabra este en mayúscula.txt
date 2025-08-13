@@ -1,0 +1,18 @@
+/* Haz que la primera letra de una palabra este en mayúscula
+Devuelve la cadena proporcionada con la primera letra de cada palabra en mayúsculas. Asegúrese de que el resto de la palabra esté en minúsculas.
+
+Como propósito de este ejercicio, debes también usar mayúsculas conectando palabras como they of. */
+
+function titleCase(str) {
+   let newTitle = str.split(" ");
+   let updatedTitle = [];
+  for (let st in newTitle) {
+    updatedTitle[st] = newTitle[st][0].toUpperCase() + newTitle[st].slice(1).toLowerCase();
+  }
+  return updatedTitle.join(" ");
+}
+
+console.log(titleCase("I'm a little tea pot"));
+
+/* Explicación del código
+Dividimos la cadena por espacios en blanco y creamos una variable para hacer un seguimiento del título actualizado. Luego, usamos un bucle para convertir el primer carácter de la palabra en mayúscula y el resto en minúscula, creando una cadena concatenada compuesta por toda la palabra en minúscula y el primer carácter reemplazado por su mayúscula. */

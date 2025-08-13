@@ -1,0 +1,18 @@
+function checkPositive(arr) {
+  // Cambia solo el código debajo de esta línea
+  return arr.every(function(num) {
+    return num > 0;
+  });
+  // Cambia solo el código encima de esta línea
+}
+
+checkPositive([1, 2, 3, -4, 5]); // Debería retornar false
+checkPositive([1, 2, 3, 4, 5]);  // Debería retornar true
+
+
+/*  Explicación:
+Método every(): Este método verifica si todos los elementos del array cumplen con la condición proporcionada en la función callback. En este caso, la condición es que el número sea mayor que 0 (num > 0).
+
+Devolver el resultado: La función checkPositive devuelve true si todos los números en el array son positivos, y false si al menos uno de ellos no lo es.
+
+¡Prueba este código y cuéntame cómo te va! Si necesitas más ayuda o tienes alguna otra pregunta, estoy aquí para asistirte. 🚀*/

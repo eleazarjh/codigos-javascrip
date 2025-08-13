@@ -1,0 +1,31 @@
+/*Restringir posibles nombres de usuario
+Los nombres de usuario se utilizan en todas partes en Internet. Son los que dan a los usuarios una identidad única en tus sitios favoritos.
+
+Se necesita comprobar todos los nombres de usuario en una base de datos. Estas son algunas reglas simples que los usuarios deben seguir al crear su nombre de usuario.
+
+1 Los nombres de usuario sólo pueden utilizar caracteres alfanuméricos.
+
+2 Los números únicos del nombre de usuario tienen que estar al final. Puede tener un cero o más al final. El nombre de usuario no puede iniciarse con un número.
+
+3 Las letras del nombre de usuario pueden ser minúsculas y mayúsculas.
+
+4 Los nombres de usuario deben tener al menos dos caracteres. Un nombre de usuario de dos caracteres sólo puede utilizar letras del alfabeto como caracteres.
+
+Cambia la expresión regular userCheckpara que se ajuste a las restricciones indicadas anteriormente. */
+
+let username = "JackOfAllTrades";
+let userCheck = /^[a-z][a-z]+\d*$|^[a-z]\d\d+$/i; // Cambia esta línea
+let result = userCheck.test(username);
+
+/* Explicación del código
+1 ^- inicio de entrada
+2 [a-z]- el primer caracter es una letra
+3 [a-z]+- los siguientes caracteres son letras
+4 \d*$- la entrada termina con 0 o más dígitos
+5 |- o
+6 ^[a-z]- el primer caracter es una letra
+7 \d\d+- los siguientes caracteres son 2 o más dígitos
+8 $- fin de la entrada */
+
+/* 9 \d*- y termina con cero o más números
+10 i- Ignorar mayúsculas y minúsculas de la entrada */

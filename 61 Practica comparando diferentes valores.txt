@@ -1,0 +1,11 @@
+// Configuración
+function compareEquality(a, b) {
+  if (10 === "10") { // Cambia esta línea
+  ("20" === 20)
+    return "Equal";
+  }
+  return "Not Equal";
+}
+
+compareEquality(10, "10");
+compareEquality("20", 20);

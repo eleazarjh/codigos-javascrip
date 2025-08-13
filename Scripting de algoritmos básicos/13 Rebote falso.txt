@@ -1,0 +1,25 @@
+/* Rebote falso
+Elimina todos los valores falsos de un arreglo. Devuelve un nuevo arreglo; no altera el arreglo original.
+
+Los valores falsos en JavaScript son false, null, 0, "", undefinedy NaN.
+
+Sugerencia: Intenta convertir cada valor a booleano. */
+
+function bouncer(arr) {
+   const filteredArr = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i]) filteredArr.push(arr[i]);
+  }
+  return filteredArr;
+}
+
+console.log(bouncer([7, "ate", "", false, 9]));
+
+/* Explicación del código
+Creamos un nuevo array vacío ( filteredArr).
+Usamos un ciclo for para iterar sobre todos los elementos de la matriz proporcionada ( arr).
+
+Usamos la declaración if para verificar si el elemento actual es verdadero 754 o falsamente 
+
+Si el elemento es verdadero, lo enviamos a la nueva matriz (newArray). Esto da como resultado que la nueva matriz ( filteredArr) contenga solo elementos verdaderos.
+Devolvemos la nueva matriz (filteredArr). */

@@ -1,0 +1,23 @@
+/* Agrega elementos al final de un arreglo utilizando concat en lugar de push
+La programación funcional consiste en crear y utilizar funciones no mutantes.
+
+En el reto anterior se introduce el método concatcomo una forma de unir varios arreglos en uno nuevo sin alterar los arreglos originales. Comparar concatcon el método push. pushañade elementos al final del propio arreglo sobre el que es invocado, alterando dicho arreglo. Aquí hay un ejemplo:
+
+const arr = [1, 2, 3];
+arr.push(4, 5, 6);
+arrHabría sido modificado a [1, 2, 3, 4, 5, 6], hecho que no cumple con los principios de la programación funcional.
+
+concatofrece una manera de unir nuevos elementos al final del arreglo sin ningún efecto colateral.
+
+Cambia la función nonMutatingPushde manera que utilices concatpara unir newItemal final de originalsin alterar los arreglos originalo newItem. La función debe devolver un arreglo. */
+
+function nonMutatingPush(original, newItem) {
+  // Cambia solo el código debajo de esta línea
+  return original.concat(newItem);
+
+  // Cambia solo el código encima de esta línea
+}
+
+const first = [1, 2, 3];
+const second = [4, 5];
+console.log(nonMutatingPush(first, second));

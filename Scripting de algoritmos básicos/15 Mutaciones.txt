@@ -1,0 +1,16 @@
+function mutation(arr) {
+   const test = arr[1].toLowerCase();
+  const target = arr[0].toLowerCase();
+  for (let i = 0; i < test.length; i++) {
+    if (target.indexOf(test[i]) < 0) return false;
+  }
+  return true;
+}
+
+console.log(mutation(["hello", "hey"]));
+
+/* Explicación del código
+Primero, ponemos en minúsculas las dos cadenas de la matriz. testcontendrá lo que buscamos en target.
+Luego, hacemos un bucle a través de nuestros caracteres de prueba y, si no encontramos alguno de ellos return false, .
+
+Si se encuentran todos , el bucle finalizará sin devolver nada y llegaremos a return true. */

@@ -1,0 +1,13 @@
+// Configuración
+function testNotEqual(val) {
+  if (val != 99) { // Cambia esta línea
+  val != "99" // Equal
+  val != 12   // Not Equal
+  val != "12"  //Not Equal
+  val != "bob"  //Not Equal
+    return "Not Equal";
+  }
+  return "Equal";
+}
+
+testNotEqual(10);

@@ -1,0 +1,19 @@
+/* Recorta una cadena
+Recorta una cadena (primer argumento) si es más larga que la longitud máxima proporcionada (segundo argumento). Devuelve la cadena recortada con un ...al final.
+
+ */
+
+function truncateString(str, num) {
+   if (str.length > num) {
+    return str.slice(0, num) + "...";
+  } else {
+    return str;
+  }
+}
+
+console.log(truncateString("A-tisket a-tasket A green and yellow basket", 8));
+
+/* Explicación del código
+Comenzamos con una if declaración simple para determinar uno de dos resultados…
+Si la longitud de nuestra cadena es mayor que la que num queremos truncar, devolvemos una porción de nuestra cadena que comienza en el carácter 0 y termina en num. Luego, agregamos our '...'al final de la cadena.
+Sin embargo, si la situación anterior no es verdadera, significa que la longitud de nuestra cadena es menor que la del truncamiento num. Por lo tanto, podemos simplemente devolver la cadena. */

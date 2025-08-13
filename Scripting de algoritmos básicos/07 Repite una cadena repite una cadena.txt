@@ -1,0 +1,20 @@
+/* Repite una cadena repite una cadena
+Repite una cadena dada str(primer argumento) por un número ( num) de veces (segundo argumento). Devuelve una cadena vacía si numno es un número positivo. Para este desafío, no utilice el método incorporado .repeat(). */
+
+function repeatStringNumTimes(str, num) {
+   let accumulatedStr = "";
+
+  for (let i = 0; i < num; i++) {
+    accumulatedStr += str;
+  }
+
+  return accumulatedStr;
+}
+
+console.log(repeatStringNumTimes("abc", 3));
+
+/* Explicación del código
+Crea una variable de cadena vacía para almacenar la palabra repetida.
+Utilice un for bucle o un bucle for para repetir el código tantas veces como sea necesario según num
+Luego agregamos la cadena a la variable creada en el paso uno dentro del bucle.
+Al final del bucle, devuelve la variable de la palabra repetida. */
